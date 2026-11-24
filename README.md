@@ -1,0 +1,69 @@
+<h1 align="center">Hi, I'm Arun 👋</h1>
+<h3 align="center">Product Manager · Growth, Trust & Safety, and Data-driven Product</h3>
+
+<p align="center">
+I build products where data, ML and user trust meet. I write specs, ship prototypes,
+and measure what matters.
+</p>
+
+---
+
+### 🔭 What I work on
+
+- **Trust & Safety:** policy-risk detection, abuse prevention, explainable enforcement
+- **Growth and lifecycle:** activation, retention cohorts, paywall and onboarding experiments
+- **Performance marketing analytics:** ROAS/CAC, promo ROI, creative teardowns
+- **AI-powered PM tooling:** turning reviews, funnels and ads into backlogs and briefs with LLMs
+
+### ⭐ Featured project
+
+<table>
+<tr>
+<td width="60%">
+
+#### [🛡️ TrustGuard](https://github.com/ArunVijayNura/trustguard)
+Policy-risk detection for app marketplaces. Explainable policy rules plus an ML model route every
+submission to **allow / human review / block**, with a reason for each decision.
+
+- Hybrid system catches **80%** of violations vs **66%** for rules alone, at a **0.1%** false-block rate (synthetic data)
+- FastAPI service, Streamlit reviewer console, Docker, CI on Python 3.10–3.12
+- Full **PRD** with north-star and guardrail metrics
+
+`Python` `scikit-learn` `FastAPI` `Streamlit` `Docker` `GitHub Actions`
+
+</td>
+<td width="40%"><img src="https://raw.githubusercontent.com/ArunVijayNura/trustguard/main/docs/img/review-queue.jpg" alt="TrustGuard"></td>
+</tr>
+</table>
+
+### 🧰 More projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [AppVoice Review Miner](https://github.com/ArunVijayNura/appvoice-review-miner) | Turns App Store & Play reviews into RICE-scored backlogs and PRDs | Python · Gemini |
+| [GrowthSprint CRO Copilot](https://github.com/ArunVijayNura/growthsprint-cro-copilot) | Audits onboarding & paywalls with the Fogg model; sizes A/B tests | Python · Gemini · Stats |
+| [AI Ad Teardown Tool](https://github.com/ArunVijayNura/ai-ad-teardown-tool) | Reverse-engineers competitor ad copy, creatives and video hooks | Python · Streamlit · Gemini |
+| [User Cohort Retention](https://github.com/ArunVijayNura/user-cohort-retention-sql) | Month-over-month retention and LTV by acquisition channel | SQL |
+| [Promo ROI Analysis](https://github.com/ArunVijayNura/uber-promo-roi-analysis) | Promo hunters vs organic riders, campaign ROI and payback | SQL |
+| [Ad Spend ROAS](https://github.com/ArunVijayNura/ad-spend-roas-project) | Blends spend and purchases into ROAS/CAC; flags weak campaigns | SQL |
+
+### 🛠️ Toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+
+**PM craft:** PRDs · metric trees · A/B test design · RICE prioritisation · cohort & funnel analysis · experiment sizing
+
+### 📊 GitHub stats
+
+<p>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=ArunVijayNura&show_icons=true&hide_border=true&count_private=true" alt="stats">
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunVijayNura&layout=compact&hide_border=true" alt="languages">
+</p>
