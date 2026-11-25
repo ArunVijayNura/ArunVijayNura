@@ -29,6 +29,8 @@ submission to **allow / human review / block**, with a reason for each decision.
 - FastAPI service, Streamlit reviewer console, Docker, CI on Python 3.10–3.12
 - Full **PRD** with north-star and guardrail metrics
 
+**[▶ Live demo](https://trustguard.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/trustguard)**
+
 `Python` `scikit-learn` `FastAPI` `Streamlit` `Docker` `GitHub Actions`
 
 </td>
