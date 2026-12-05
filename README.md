@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Arun 👋</h1>
-<h3 align="center">Product Manager · Growth, Trust & Safety, and Data-driven Product</h3>
+<h3 align="center">Product Manager · Growth, Lifecycle, Trust & Safety</h3>
 
 <p align="center">
 I build products where data, ML and user trust meet. I write specs, ship prototypes,
@@ -15,7 +15,28 @@ and measure what matters.
 - **Performance marketing analytics:** ROAS/CAC, promo ROI, creative teardowns
 - **AI-powered PM tooling:** turning reviews, funnels and ads into backlogs and briefs with LLMs
 
-### ⭐ Featured project
+### ⭐ Featured projects
+
+<table>
+<tr>
+<td width="60%">
+
+#### [📈 AdLift: product case study, problem to launch](https://github.com/ArunVijayNura/adlift)
+How I'd keep small advertisers from quitting a self-serve ads platform, written up as the full PM process:
+**discovery → RICE prioritisation → PRD → metric tree → A/B test design → live prototype → launch plan**.
+
+- Key insight: advertisers who can't *see* conversions leave (20% vs 7% monthly churn)
+- Prototype ranks at-risk advertisers by revenue saved, with a reason and one next-best action each
+- Experiment redesigned from 7 weeks to 4 by testing only flagged advertisers
+
+**[▶ Live prototype](https://adlift.streamlit.app/)** · **[Read the case study](https://github.com/ArunVijayNura/adlift#the-case-study-step-by-step)**
+
+`Product discovery` `PRD` `Metrics` `A/B testing` `Python` `Streamlit`
+
+</td>
+<td width="40%"><img src="https://raw.githubusercontent.com/ArunVijayNura/adlift/main/docs/img/queue.jpg" alt="AdLift"></td>
+</tr>
+</table>
 
 <table>
 <tr>
