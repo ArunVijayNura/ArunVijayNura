@@ -22,6 +22,27 @@ and measure what matters.
 <tr>
 <td width="60%">
 
+#### [🛫 PolicyPilot: fixing policy problems before developers submit](https://github.com/ArunVijayNura/policypilot)
+A PM case study on helping first-time app developers pass app-store review on the first try:
+**discovery → RICE → PRD → metric tree → A/B test design → live prototype → launch plan**.
+
+- Key insight: **46%** of first-time developers are rejected on their first submission (vs 20% for studios)
+- In **66%** of those rejections, every problem was visible before submitting: paperwork, not bad apps
+- Prototype runs eight pre-submission checks and says exactly which field to fix
+
+**[▶ Live prototype](https://policypilot-casestudy.streamlit.app/)** · **[Read the case study](https://github.com/ArunVijayNura/policypilot#readme)**
+
+`Trust & Safety` `Developer experience` `PRD` `Metrics` `A/B testing` `Streamlit`
+
+</td>
+<td width="40%"><img src="https://raw.githubusercontent.com/ArunVijayNura/policypilot/main/docs/img/check.jpg" alt="PolicyPilot"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="60%">
+
 #### [💳 PayClarity: recovering trust after failed UPI payments](https://github.com/ArunVijayNura/payclarity)
 A PM case study on the moment a payment fails and the app just says *"Payment failed. Please try again later."*
 **discovery → RICE (and when to override it) → PRD → metric tree → A/B test design → live prototype → launch plan**.
