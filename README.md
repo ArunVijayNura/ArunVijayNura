@@ -11,11 +11,33 @@ and measure what matters.
 ### 🔭 What I work on
 
 - **Trust & Safety:** policy-risk detection, abuse prevention, explainable enforcement
+- **Payments and fintech:** failed-payment recovery, user trust, experiment design under noisy outages
 - **Growth and lifecycle:** activation, retention cohorts, paywall and onboarding experiments
 - **Performance marketing analytics:** ROAS/CAC, promo ROI, creative teardowns
 - **AI-powered PM tooling:** turning reviews, funnels and ads into backlogs and briefs with LLMs
 
 ### ⭐ Featured projects
+
+<table>
+<tr>
+<td width="60%">
+
+#### [💳 PayClarity: recovering trust after failed UPI payments](https://github.com/ArunVijayNura/payclarity)
+A PM case study on the moment a payment fails and the app just says *"Payment failed. Please try again later."*
+**discovery → RICE (and when to override it) → PRD → metric tree → A/B test design → live prototype → launch plan**.
+
+- Key insight: 62% of failures are the bank's fault, yet 70% of failed payments are abandoned
+- A "money debited, status pending" failure makes users **2.8×** as likely to go inactive
+- Outage detector picks when to nudge users to another bank (switching works 94% vs 21% for retrying)
+
+**[▶ Live prototype](https://payclarity.streamlit.app/)** · **[Read the case study](https://github.com/ArunVijayNura/payclarity#the-case-study-step-by-step)**
+
+`Payments` `Product discovery` `PRD` `Metrics` `A/B testing` `Streamlit`
+
+</td>
+<td width="40%"><img src="https://raw.githubusercontent.com/ArunVijayNura/payclarity/main/docs/img/messages.jpg" alt="PayClarity"></td>
+</tr>
+</table>
 
 <table>
 <tr>
