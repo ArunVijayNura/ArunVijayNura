@@ -22,6 +22,27 @@ and measure what matters.
 <tr>
 <td width="60%">
 
+#### [🌉 TrialBridge: turning free trials into subscribers who stay](https://github.com/ArunVijayNura/trialbridge)
+A PM case study on the 7-day free trial of a subscription app:
+**discovery → RICE (and what to reject) → PRD → north star → A/B test design → live prototype → launch plan**.
+
+- Key insight: **37%** of cancels happen on day 0–1, mostly out of fear of the charge, and 86% of those users kept using the app
+- North star is active subscribers at day 60, not trial conversion; the charge reminder lowers gross sales but cuts refunds by a third
+- Prototype: a trial coach that sends one tailored nudge a day, only to users who are off track
+
+**[▶ Live prototype](https://trialbridge-casestudy.streamlit.app/)** · **[Read the case study](https://github.com/ArunVijayNura/trialbridge#readme)**
+
+`Subscriptions` `Lifecycle` `PRD` `Metrics` `A/B testing` `Streamlit`
+
+</td>
+<td width="40%"><img src="https://raw.githubusercontent.com/ArunVijayNura/trialbridge/main/docs/img/coach.jpg" alt="TrialBridge"></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="60%">
+
 #### [🛫 PolicyPilot: fixing policy problems before developers submit](https://github.com/ArunVijayNura/policypilot)
 A PM case study on helping first-time app developers pass app-store review on the first try:
 **discovery → RICE → PRD → metric tree → A/B test design → live prototype → launch plan**.
