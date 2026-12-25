@@ -30,6 +30,8 @@ Working code with tests, a PRD or decision log, and results checked on simulated
 
 AI bidders trust the numbers they are given. This checks the numbers before the budget may change. Losses from double-counted conversions fell from <b>$4,654 to $35</b>.
 
+**[▶ Live demo](https://spendbreaker.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/spendbreaker)**
+
 <sub>Python · FastAPI · Statistics</sub>
 
 </td>
@@ -40,6 +42,8 @@ AI bidders trust the numbers they are given. This checks the numbers before the 
 **[🧾 ClaimProof: every ad claim needs a receipt](https://github.com/ArunVijayNura/claimproof)**
 
 Checks ad copy line by line against approved facts. On tricky wording, bad claims let through fell from <b>11 of 23 to 0 of 23</b>. The cost: more good claims wait for a person.
+
+**[▶ Live demo](https://claimproof.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/claimproof)**
 
 <sub>Python · NLP · Trust & Safety</sub>
 
@@ -54,6 +58,8 @@ Checks ad copy line by line against approved facts. On tricky wording, bad claim
 
 Five attribution methods in SQL, next to the truth. Last click says brand search costs <b>$2</b> per order; in this shop the true cost is <b>$70</b>.
 
+**[▶ Live demo](https://attributionlab.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/attributionlab)**
+
 <sub>SQL · DuckDB · Attribution</sub>
 
 </td>
@@ -64,6 +70,8 @@ Five attribution methods in SQL, next to the truth. Last click says brand search
 **[🧪 LiftLab: did the ads cause those sales?](https://github.com/ArunVijayNura/liftlab)**
 
 Plans and reads city on/off tests, then says keep, cut or not clear. Typical miss of <b>1 point</b>, against 14 for before-and-after.
+
+**[▶ Live demo](https://liftlab-geotest.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/liftlab)**
 
 <sub>Python · Incrementality · Experiments</sub>
 
@@ -85,7 +93,7 @@ A PM case study on quick-commerce delivery times:
 - **31%** of orders break the promise, rising to 71% at peak hours with rain
 - Prototype sets a promise per order and sends one alert before a delay
 
-**[Read the case study](https://github.com/ArunVijayNura/promiseright#readme)**
+**[▶ Live prototype](https://promiseright.streamlit.app/)** · **[Read the case study](https://github.com/ArunVijayNura/promiseright#readme)**
 
 `Quick commerce` `Customer trust` `PRD` `Metrics` `A/B testing` `Streamlit`
 
