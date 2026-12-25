@@ -16,7 +16,83 @@ and measure what matters.
 - **Performance marketing analytics:** ROAS/CAC, promo ROI, creative teardowns
 - **AI-powered PM tooling:** turning reviews, funnels and ads into backlogs and briefs with LLMs
 
+### 🆕 Latest builds: better decisions about ad spend
+
+Working code with tests, a PRD or decision log, and results checked on simulated data where the true answer is known.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/spendbreaker"><img src="https://raw.githubusercontent.com/ArunVijayNura/spendbreaker/main/docs/img/drill.png" alt="SpendBreaker"></a>
+
+**[🔌 SpendBreaker: a circuit breaker for ad budgets](https://github.com/ArunVijayNura/spendbreaker)**
+
+AI bidders trust the numbers they are given. This checks the numbers before the budget may change. Losses from double-counted conversions fell from <b>$4,654 to $35</b>.
+
+<sub>Python · FastAPI · Statistics</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/claimproof"><img src="https://raw.githubusercontent.com/ArunVijayNura/claimproof/main/docs/img/check.png" alt="ClaimProof"></a>
+
+**[🧾 ClaimProof: every ad claim needs a receipt](https://github.com/ArunVijayNura/claimproof)**
+
+Checks ad copy line by line against approved facts. On tricky wording, bad claims let through fell from <b>11 of 23 to 0 of 23</b>. The cost: more good claims wait for a person.
+
+<sub>Python · NLP · Trust & Safety</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/attributionlab"><img src="https://raw.githubusercontent.com/ArunVijayNura/attributionlab/main/docs/img/cut.png" alt="AttributionLab"></a>
+
+**[🔀 AttributionLab: which channel would you cut?](https://github.com/ArunVijayNura/attributionlab)**
+
+Five attribution methods in SQL, next to the truth. Last click says brand search costs <b>$2</b> per order; in this shop the true cost is <b>$70</b>.
+
+<sub>SQL · DuckDB · Attribution</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/liftlab"><img src="https://raw.githubusercontent.com/ArunVijayNura/liftlab/main/docs/img/read.png" alt="LiftLab"></a>
+
+**[🧪 LiftLab: did the ads cause those sales?](https://github.com/ArunVijayNura/liftlab)**
+
+Plans and reads city on/off tests, then says keep, cut or not clear. Typical miss of <b>1 point</b>, against 14 for before-and-after.
+
+<sub>Python · Incrementality · Experiments</sub>
+
+</td>
+</tr>
+</table>
+
 ### ⭐ Featured projects
+
+<table>
+<tr>
+<td width="60%">
+
+#### [⏱️ PromiseRight: delivery promises an app can keep](https://github.com/ArunVijayNura/promiseright)
+A PM case study on quick-commerce delivery times:
+**discovery → PRD → metrics → A/B test design → prototype**.
+
+- Key insight: customers judge the app against what it said, not the clock. A kept 14.5-minute promise brought **72%** back; a broken 10-minute one, delivered in 12, brought back **50%**
+- **31%** of orders break the promise, rising to 71% at peak hours with rain
+- Prototype sets a promise per order and sends one alert before a delay
+
+**[Read the case study](https://github.com/ArunVijayNura/promiseright#readme)**
+
+`Quick commerce` `Customer trust` `PRD` `Metrics` `A/B testing` `Streamlit`
+
+</td>
+<td width="40%"><img src="https://raw.githubusercontent.com/ArunVijayNura/promiseright/main/docs/img/engine.jpg" alt="PromiseRight"></td>
+</tr>
+</table>
 
 <table>
 <tr>
