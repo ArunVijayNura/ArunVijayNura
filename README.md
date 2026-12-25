@@ -77,6 +77,28 @@ Plans and reads city on/off tests, then says keep, cut or not clear. Typical mis
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/earlyread"><img src="https://raw.githubusercontent.com/ArunVijayNura/earlyread/main/docs/img/calls.png" alt="EarlyRead"></a>
+
+</td>
+<td width="50%" valign="top">
+
+**[⏳ EarlyRead: scale it, cut it, or wait?](https://github.com/ArunVijayNura/earlyread)**
+
+Turns a new campaign's first week into a 90-day range, and says when there is enough to act on.
+
+- One day-7 target for every channel cut <b>46%</b> of the winners
+- A target per channel cut <b>6%</b>, and EarlyRead cut <b>3%</b>
+- Most of the gain is free: it needs a target per channel, not a model
+
+**[▶ Live demo](https://earlyread.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/earlyread)**
+
+<sub>SQL · Python · Early LTV · User acquisition</sub>
+
+</td>
+</tr>
 </table>
 
 ### ⭐ Featured projects
