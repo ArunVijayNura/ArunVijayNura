@@ -16,11 +16,39 @@ and measure what matters.
 - **Performance marketing analytics:** ROAS/CAC, promo ROI, creative teardowns
 - **AI-powered PM tooling:** turning reviews, funnels and ads into backlogs and briefs with LLMs
 
-### 🆕 Latest builds: better decisions about ad spend
+### 🆕 Latest builds: product, policy and growth decisions
 
 Working code with tests, a PRD or decision log, and results checked on simulated data where the true answer is known.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/secondlook"><img src="https://raw.githubusercontent.com/ArunVijayNura/secondlook/main/docs/img/queue.png" alt="SecondLook"></a>
+
+**[⚖️ SecondLook: which appeal gets read first?](https://github.com/ArunVijayNura/secondlook)**
+
+Sets the order of app-removal appeals. Good apps stayed offline <b>2.1 days instead of 4.9</b>, with the same reviewers, and the longest wait was 25 days, not 91.
+
+**[▶ Live demo](https://secondlook-appeals.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/secondlook)**
+
+<sub>Python · Trust & Safety · Policy operations</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/launchgate"><img src="https://raw.githubusercontent.com/ArunVijayNura/launchgate/main/docs/img/read.png" alt="LaunchGate"></a>
+
+**[🚦 LaunchGate: the A/B test is green. Ship it?](https://github.com/ArunVijayNura/launchgate)**
+
+Checks proof, split, fading lift and guardrails. Mistaken launches fell from <b>54% to 20%</b>. The cost: it misses 25% of the real wins.
+
+**[▶ Live demo](https://launchgate.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/launchgate)**
+
+<sub>Python · A/B testing · Statistics</sub>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
