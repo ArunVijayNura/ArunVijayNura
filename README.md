@@ -18,10 +18,23 @@ and measure what matters.
 
 ### 🆕 Latest builds: product, policy and growth decisions
 
-Working code with tests, a PRD or decision log, and results checked on simulated data where the true answer is known.
+Working code with tests, a PRD or decision log, and results checked on simulated data or made-up cases where the true answer is known.
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ArunVijayNura/adappeal"><img src="https://raw.githubusercontent.com/ArunVijayNura/adappeal/main/docs/img/case.png" alt="AdAppeal"></a>
+
+**[🔎 AdAppeal: Google rejected your ad. Fix it or appeal?](https://github.com/ArunVijayNura/adappeal)**
+
+An AI agent that investigates, shows its evidence and lets a person decide. Right next step in <b>95%</b> of 117 unseen, made-up cases, against <b>68%</b> for a checklist. Weak spot: personalised ads.
+
+**[▶ Live demo](https://adappeal.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/adappeal)**
+
+<sub>Python · Gemini · AI agent · Ad policy</sub>
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/secondlook"><img src="https://raw.githubusercontent.com/ArunVijayNura/secondlook/main/docs/img/queue.png" alt="SecondLook"></a>
@@ -35,6 +48,8 @@ Sets the order of app-removal appeals. Good apps stayed offline <b>2.1 days inst
 <sub>Python · Trust & Safety · Policy operations</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/launchgate"><img src="https://raw.githubusercontent.com/ArunVijayNura/launchgate/main/docs/img/read.png" alt="LaunchGate"></a>
@@ -48,8 +63,6 @@ Checks proof, split, fading lift and guardrails. Mistaken launches fell from <b>
 <sub>Python · A/B testing · Statistics</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/spendbreaker"><img src="https://raw.githubusercontent.com/ArunVijayNura/spendbreaker/main/docs/img/drill.png" alt="SpendBreaker"></a>
@@ -63,6 +76,8 @@ AI bidders trust the numbers they are given. This checks the numbers before the 
 <sub>Python · FastAPI · Statistics</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/claimproof"><img src="https://raw.githubusercontent.com/ArunVijayNura/claimproof/main/docs/img/check.png" alt="ClaimProof"></a>
@@ -76,8 +91,6 @@ Checks ad copy line by line against approved facts. On tricky wording, bad claim
 <sub>Python · NLP · Trust & Safety</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/attributionlab"><img src="https://raw.githubusercontent.com/ArunVijayNura/attributionlab/main/docs/img/cut.png" alt="AttributionLab"></a>
@@ -91,6 +104,8 @@ Five attribution methods in SQL, next to the truth. Last click says brand search
 <sub>SQL · DuckDB · Attribution</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/liftlab"><img src="https://raw.githubusercontent.com/ArunVijayNura/liftlab/main/docs/img/read.png" alt="LiftLab"></a>
@@ -104,14 +119,9 @@ Plans and reads city on/off tests, then says keep, cut or not clear. Typical mis
 <sub>Python · Incrementality · Experiments</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/earlyread"><img src="https://raw.githubusercontent.com/ArunVijayNura/earlyread/main/docs/img/calls.png" alt="EarlyRead"></a>
-
-</td>
-<td width="50%" valign="top">
 
 **[⏳ EarlyRead: scale it, cut it, or wait?](https://github.com/ArunVijayNura/earlyread)**
 
