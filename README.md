@@ -37,6 +37,21 @@ An AI agent that investigates, shows its evidence and lets a person decide. Righ
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/ArunVijayNura/secondtry"><img src="https://raw.githubusercontent.com/ArunVijayNura/secondtry/main/docs/img/demo.png" alt="SecondTry"></a>
+
+**[🔁 SecondTry: Google Play rejected your app. Now what?](https://github.com/ArunVijayNura/secondtry)**
+
+An AI agent that finds whether the app, the listing or the forms are wrong. Right next step in <b>96%</b> of 111 unseen, made-up cases, against <b>86%</b> for one well-briefed AI answer. When a detail is missing, it asks instead of guessing.
+
+**[▶ Live demo](https://secondtry-play.streamlit.app/)** · **[Source](https://github.com/ArunVijayNura/secondtry)**
+
+<sub>Python · Gemini · AI agent · Google Play policy</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/ArunVijayNura/whydip"><img src="https://raw.githubusercontent.com/ArunVijayNura/whydip/main/docs/img/demo.png" alt="WhyDip"></a>
 
 **[📉 WhyDip: the number dropped. Why?](https://github.com/ArunVijayNura/whydip)**
@@ -48,8 +63,6 @@ Checks noise, tracking and visitors before blaming the product. Simple rules bla
 <sub>Python · Root cause · Product analytics</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/pingworth"><img src="https://raw.githubusercontent.com/ArunVijayNura/pingworth/main/docs/img/demo.png" alt="PingWorth"></a>
@@ -63,6 +76,8 @@ Weighs today's visit against losing the user. It matched a limit of three a week
 <sub>Python · Lifecycle · Retention</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/buildortest"><img src="https://raw.githubusercontent.com/ArunVijayNura/buildortest/main/docs/img/demo.png" alt="BuildOrTest"></a>
@@ -76,8 +91,6 @@ About the same value as RICE with <b>a third of the wasted building</b>. The cat
 <sub>Python · Prioritisation · Product discovery</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/secondlook"><img src="https://raw.githubusercontent.com/ArunVijayNura/secondlook/main/docs/img/queue.png" alt="SecondLook"></a>
@@ -91,6 +104,8 @@ Sets the order of app-removal appeals. Good apps stayed offline <b>2.1 days inst
 <sub>Python · Trust & Safety · Policy operations</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/launchgate"><img src="https://raw.githubusercontent.com/ArunVijayNura/launchgate/main/docs/img/read.png" alt="LaunchGate"></a>
@@ -104,8 +119,6 @@ Checks proof, split, fading lift and guardrails. Mistaken launches fell from <b>
 <sub>Python · A/B testing · Statistics</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/spendbreaker"><img src="https://raw.githubusercontent.com/ArunVijayNura/spendbreaker/main/docs/img/drill.png" alt="SpendBreaker"></a>
@@ -119,6 +132,8 @@ AI bidders trust the numbers they are given. This checks the numbers before the 
 <sub>Python · FastAPI · Statistics</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/claimproof"><img src="https://raw.githubusercontent.com/ArunVijayNura/claimproof/main/docs/img/check.png" alt="ClaimProof"></a>
@@ -132,8 +147,6 @@ Checks ad copy line by line against approved facts. On tricky wording, bad claim
 <sub>Python · NLP · Trust & Safety</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/attributionlab"><img src="https://raw.githubusercontent.com/ArunVijayNura/attributionlab/main/docs/img/cut.png" alt="AttributionLab"></a>
@@ -147,6 +160,8 @@ Five attribution methods in SQL, next to the truth. Last click says brand search
 <sub>SQL · DuckDB · Attribution</sub>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/liftlab"><img src="https://raw.githubusercontent.com/ArunVijayNura/liftlab/main/docs/img/read.png" alt="LiftLab"></a>
@@ -160,8 +175,6 @@ Plans and reads city on/off tests, then says keep, cut or not clear. Typical mis
 <sub>Python · Incrementality · Experiments</sub>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/ArunVijayNura/earlyread"><img src="https://raw.githubusercontent.com/ArunVijayNura/earlyread/main/docs/img/calls.png" alt="EarlyRead"></a>
